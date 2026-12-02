@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://motobond-inventory-management.vercel.app/sitemap.xml
